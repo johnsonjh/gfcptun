@@ -1,6 +1,6 @@
 module github.com/johnsonjh/gfcptun
 
-go 1.25.0
+go 1.26
 
 toolchain go1.27.5
 
@@ -9,8 +9,8 @@ require (
 	github.com/johnsonjh/gfcp v0.0.0-20260703014902-53849010b27c
 	github.com/johnsonjh/gfsmux v0.0.0-20260721060612-ee1b6b985667
 	github.com/pkg/errors v0.9.2-0.20260327151000-87f8819acf6d
-	github.com/urfave/cli/v3 v3.14.0
-	github.com/urfave/cli/v3 v3.14.0
+	github.com/urfave/cli v1.22.17
+	github.com/urfave/cli/v3 v3.15.0
 	github.com/xtaci/tcpraw v1.2.32
 )
 
